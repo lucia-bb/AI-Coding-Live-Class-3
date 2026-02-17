@@ -63,5 +63,5 @@
   /* ── Typography ──
    * --font-{name} → font-{name}
    * e.g. --font-sans → font-sans (applied on <body> in index.html) */
-  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-sans: 'Work Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 }

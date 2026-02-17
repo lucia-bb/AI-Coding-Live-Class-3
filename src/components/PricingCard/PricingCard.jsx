@@ -5,14 +5,14 @@ import Button from '../Button/Button';
 
 function PricingCard({ title, priceAmount, pricePeriod, includesText, features, buttonText, buttonVariant }) {
     return (
-        <div className="flex flex-col min-h-[380px] bg-card rounded p-4 w-80 shrink-0">
+        <div className="flex flex-col min-h-[380px] bg-card rounded-lg p-4 w-80 shrink-0">
             <div className="flex flex-col">
-                <h3 className="text-[22px] leading-7 font-normal text-text-primary mb-2">
+                <h3 className="text-[22px] leading-7 font-medium text-text-primary mb-2">
                     {title}
                 </h3>
 
                 <p className="text-xl text-text-muted inline-flex items-baseline">
-                    <span className="text-[22px] font-normal text-text-muted">{priceAmount}</span>
+                    <span className="text-[20px] font-regular text-text-muted">{priceAmount}</span>
                     {pricePeriod != null && (
                         <span className="text-sm text-text-muted">{pricePeriod}</span>
                     )}
